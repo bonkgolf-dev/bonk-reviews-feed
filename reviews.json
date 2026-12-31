@@ -67,6 +67,69 @@
    "date": "2026-08-29"
   }
  ],
+ "site": [
+  {
+   "name": "Christopher H.",
+   "text": "Good materials, comfortable fit and stylish. Very happy with the purchase.",
+   "product": "Twilight",
+   "date": "2026-12-26"
+  },
+  {
+   "name": "Paul D.",
+   "text": "Great quality hat. Fits great. Excellent fast shipping and packaging and love the tee holder. Thanks!",
+   "product": "Pin Raider",
+   "date": "2026-11-05"
+  },
+  {
+   "name": "Kevin",
+   "text": "Love this hat I used it last weekend playing golf and it was very handy having tees and the ball marker right there.",
+   "product": "Fairway Finder",
+   "date": "2026-10-20"
+  },
+  {
+   "name": "Laura H.",
+   "text": "LOVED that could just slip tees into hat versus in my ponytail or behind ear. Magnetic ball marker really stays on well.",
+   "product": "Viper",
+   "date": "2026-10-12"
+  },
+  {
+   "name": "Chris",
+   "text": "Great hat for golfing. Nice waterproof and breathable material to help with the heat. Love the marker magnet in the bill and the slot for my tee.",
+   "product": "Striker",
+   "date": "2026-09-11"
+  },
+  {
+   "name": "Anthony G.",
+   "text": "Quality hat means good looks and great comfort. This is now my go to hat!",
+   "product": "BONK Golf",
+   "date": "2026-09-10"
+  },
+  {
+   "name": "Allen B.",
+   "text": "I bought the focus snap back. I love the quality design and durability. The BONK logo is eye catching and drew a lot of attention from others golfers. Looking forward to them expanding.",
+   "product": "BONK Golf",
+   "date": "2026-09-05"
+  },
+  {
+   "name": "Ronald H.",
+   "text": "Hat looks and fits great. Love the tee holders and ball marker.",
+   "product": "BONK Golf",
+   "date": "2026-09-03"
+  },
+  {
+   "name": "Jodie",
+   "text": "I absolutely love my new hat! My curly ponytail fits comfortably through 1 of 3 locations. The magnetic ball marker stays on and my tees are quickly available!",
+   "product": "Clean | Open back",
+   "date": "2026-08-22"
+  },
+  {
+   "name": "Trevor H.",
+   "text": "Extremely comfortable, come with 2 tees and the ball marker magnet works with any metal ball marker.",
+   "product": "BONK Golf",
+   "date": "2026-08-29"
+  }
+ ],
+ "photos": [],
  "all": [
   {
    "name": "Christopher H.",
@@ -249,7 +312,7 @@
    "date": "2025-12-07"
   }
  ],
- "updated": "2026-12-31T16:29:55Z",
+ "updated": "2026-12-31T16:51:57Z",
  "stats": {
   "reviews_read": 459,
   "five_star_verified": 401,
