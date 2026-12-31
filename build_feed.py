@@ -27,6 +27,9 @@ CAVEAT = re.compile(r"\bbut\b|\bwish|however|too (small|big|tight|loose)|slightl
 # Reviews about the hat in use earn a higher score.
 GOOD = re.compile(r"tee|marker|magnet|comfort|fit|quality|compliment|course|round|golf|"
                   r"durab|breathab|waterproof|favorite|best hat|go to hat|every color", re.I)
+# Reviews written about someone else's hat (gifts) read weaker than a golfer's own words.
+THIRD_PARTY = re.compile(r"husband|wife|\bsons?\b|daughter|\bdad\b|father|boyfriend|girlfriend|brother|"
+                         r"\bBIL\b|in-law|\bgift|christmas|birthday|receiver|he loves|he likes|she loves", re.I)
 PROFANE = re.compile(r"\b(shit|fuck|damn|hell|ass|crap)\b", re.I)
 
 MIN_LEN, MAX_LEN = 60, 210
@@ -112,6 +115,12 @@ def display_name(author):
 
 def tidy(text):
     t = re.sub(r"\s+", " ", unescape(text)).strip()
+    t = re.sub(r"\s*[:;]-?[)(DP]", "", t)                 # emoticons like :)
+    # Drop trailing sentences that start in lower case (usually a rushed sign-off).
+    parts = re.split(r"(?<=[.!?])\s+", t)
+    while len(parts) > 1 and parts[-1][:1].islower():
+        parts.pop()
+    t = " ".join(parts)
     t = re.sub(r"\s+([!?.,;:])", r"\1", t)
     t = re.sub(r"\bbonk\b", "BONK", t, flags=re.I)
     if t and t[-1] not in ".!?\"'”":
@@ -128,7 +137,7 @@ def build(raw):
             continue
         if not (MIN_LEN <= len(body) <= MAX_LEN) or NOT_HAT.search(product):
             continue
-        if CAVEAT.search(body) or PROFANE.search(body):
+        if CAVEAT.search(body) or PROFANE.search(body) or THIRD_PARTY.search(body):
             continue
         key = body.lower()[:80]
         if key in seen_text:          # same review posted for several products
