@@ -123,6 +123,8 @@ def tidy(text):
     t = " ".join(parts)
     t = re.sub(r"\s+([!?.,;:])", r"\1", t)
     t = re.sub(r"\bbonk\b", "BONK", t, flags=re.I)
+    t = re.sub(r"\bball market\b", "ball marker", t, flags=re.I)   # common typo
+    t = re.sub(r"!{2,}", "!", t)
     if t and t[-1] not in ".!?\"'”":
         t += "."
     return t
