@@ -1,133 +1,25 @@
 {
  "cart": [
   {
-   "name": "Julia L.",
-   "text": "I got it as a gift for my husband, he’s very particular with his hats, he really loved the fit, feel and sleek look. He loved the magnet and the tee holder slot. Overall, very happy with the purchase.",
-   "product": "Striker",
-   "date": "2026-12-27"
-  },
-  {
-   "name": "Lenise",
-   "text": "The hat looks amazing on my husband! It's unique, quality is superb, and I love the additional tee holder and ball markers!!",
-   "product": "Deep Focus",
+   "name": "Christopher H.",
+   "text": "Good materials, comfortable fit and stylish. Very happy with the purchase.",
+   "product": "Twilight",
    "date": "2026-12-26"
   },
   {
-   "name": "Pamela",
-   "text": "My husband loves the look, the golf marker and the placement of the finder.",
-   "product": "Redline",
-   "date": "2026-12-28"
+   "name": "Paul D.",
+   "text": "Great quality hat. Fits great. Excellent fast shipping and packaging and love the tee holder. Thanks!!!",
+   "product": "Pin Raider",
+   "date": "2026-11-05"
+  },
+  {
+   "name": "Kevin",
+   "text": "Love this hat I used it last weekend playing golf and it was very handy having tees and the ball marker right there.",
+   "product": "Fairway Finder",
+   "date": "2026-10-20"
   }
  ],
  "browse": [
-  {
-   "name": "Christopher H.",
-   "text": "Good materials, comfortable fit and stylish. Very happy with the purchase.",
-   "product": "Twilight",
-   "date": "2026-12-26"
-  },
-  {
-   "name": "Joe F.",
-   "text": "Durable, comfortable, and looks great. I’ve already had several compliments! I think I need one in every color! Perfect gift for golf lovers. So happy!!!",
-   "product": "Blue Clutch",
-   "date": "2026-11-24"
-  },
-  {
-   "name": "Paul D.",
-   "text": "Great quality hat. Fits great. Excellent fast shipping and packaging and love the tee holder. Thanks!!!",
-   "product": "Pin Raider",
-   "date": "2026-11-05"
-  }
- ],
- "welcome": [
-  {
-   "name": "Vanessa",
-   "text": "Obsessed with these hats! I got one for my husband and myself and they are our new favorite additions to the course:).",
-   "product": "Clean | Open back",
-   "date": "2026-11-08"
-  },
-  {
-   "name": "Kevin",
-   "text": "Love this hat I used it last weekend playing golf and it was very handy having tees and the ball marker right there.",
-   "product": "Fairway Finder",
-   "date": "2026-10-20"
-  },
-  {
-   "name": "James Y.",
-   "text": "Every weekend, I'm asked where I get the cap. Nice look, great feel. I tend to forget I carry the tees; they're stored in the cap. great producr all around.",
-   "product": "Twilight",
-   "date": "2026-10-20"
-  }
- ],
- "post": [
-  {
-   "name": "Muriah",
-   "text": "Husband likes the hat, nice material & got a kick out of the tee holders/ball marker. Will purchase again (maybe even for myself).",
-   "product": "Twilight",
-   "date": "2026-10-18"
-  }
- ],
- "all": [
-  {
-   "name": "Julia L.",
-   "text": "I got it as a gift for my husband, he’s very particular with his hats, he really loved the fit, feel and sleek look. He loved the magnet and the tee holder slot. Overall, very happy with the purchase.",
-   "product": "Striker",
-   "date": "2026-12-27"
-  },
-  {
-   "name": "Lenise",
-   "text": "The hat looks amazing on my husband! It's unique, quality is superb, and I love the additional tee holder and ball markers!!",
-   "product": "Deep Focus",
-   "date": "2026-12-26"
-  },
-  {
-   "name": "Pamela",
-   "text": "My husband loves the look, the golf marker and the placement of the finder.",
-   "product": "Redline",
-   "date": "2026-12-28"
-  },
-  {
-   "name": "Christopher H.",
-   "text": "Good materials, comfortable fit and stylish. Very happy with the purchase.",
-   "product": "Twilight",
-   "date": "2026-12-26"
-  },
-  {
-   "name": "Joe F.",
-   "text": "Durable, comfortable, and looks great. I’ve already had several compliments! I think I need one in every color! Perfect gift for golf lovers. So happy!!!",
-   "product": "Blue Clutch",
-   "date": "2026-11-24"
-  },
-  {
-   "name": "Paul D.",
-   "text": "Great quality hat. Fits great. Excellent fast shipping and packaging and love the tee holder. Thanks!!!",
-   "product": "Pin Raider",
-   "date": "2026-11-05"
-  },
-  {
-   "name": "Vanessa",
-   "text": "Obsessed with these hats! I got one for my husband and myself and they are our new favorite additions to the course:).",
-   "product": "Clean | Open back",
-   "date": "2026-11-08"
-  },
-  {
-   "name": "Kevin",
-   "text": "Love this hat I used it last weekend playing golf and it was very handy having tees and the ball marker right there.",
-   "product": "Fairway Finder",
-   "date": "2026-10-20"
-  },
-  {
-   "name": "James Y.",
-   "text": "Every weekend, I'm asked where I get the cap. Nice look, great feel. I tend to forget I carry the tees; they're stored in the cap. great producr all around.",
-   "product": "Twilight",
-   "date": "2026-10-20"
-  },
-  {
-   "name": "Muriah",
-   "text": "Husband likes the hat, nice material & got a kick out of the tee holders/ball marker. Will purchase again (maybe even for myself).",
-   "product": "Twilight",
-   "date": "2026-10-18"
-  },
   {
    "name": "Laura H.",
    "text": "LOVED that could just slip tees into hat versus in my ponytail or behind ear. Magnetic ball market really stays on well.",
@@ -135,10 +27,70 @@
    "date": "2026-10-12"
   },
   {
-   "name": "Kari B.",
-   "text": "ADORABLE!!! Ordered this for my daughter's birthday as she enjoys golf and loves doughnuts! Says it is her favorite hat by far! So pleased with my purchase and can't say enough about the customer service!",
+   "name": "Chris",
+   "text": "Great hat for golfing. Nice waterproof and breathable material to help with the heat. Love the marker magnet in the bill and the slot for my tee.",
+   "product": "Striker",
+   "date": "2026-09-11"
+  },
+  {
+   "name": "Anthony G.",
+   "text": "Quality hat means good looks and great comfort. This is now my go to hat!",
    "product": "BONK Golf",
-   "date": "2026-10-04"
+   "date": "2026-09-10"
+  }
+ ],
+ "welcome": [
+  {
+   "name": "Allen B.",
+   "text": "I bought the focus snap back. I love the quality design and durability. The BONK logo is eye catching and drew a lot of attention from others golfers. Looking forward to them expanding.",
+   "product": "BONK Golf",
+   "date": "2026-09-05"
+  },
+  {
+   "name": "Ronald H.",
+   "text": "Hat looks and fits great. Love the tee holders and ball marker.",
+   "product": "BONK Golf",
+   "date": "2026-09-03"
+  },
+  {
+   "name": "Jodie",
+   "text": "I absolutely love my new hat! My curly ponytail fits comfortably through 1 of 3 locations. The magnetic ball marker stays on and my tees are quickly available!",
+   "product": "Clean | Open back",
+   "date": "2026-08-22"
+  }
+ ],
+ "post": [
+  {
+   "name": "Trevor H.",
+   "text": "Extremely comfortable, come with 2 tees and the ball market magnet works with any metal ball marker.",
+   "product": "BONK Golf",
+   "date": "2026-08-29"
+  }
+ ],
+ "all": [
+  {
+   "name": "Christopher H.",
+   "text": "Good materials, comfortable fit and stylish. Very happy with the purchase.",
+   "product": "Twilight",
+   "date": "2026-12-26"
+  },
+  {
+   "name": "Paul D.",
+   "text": "Great quality hat. Fits great. Excellent fast shipping and packaging and love the tee holder. Thanks!!!",
+   "product": "Pin Raider",
+   "date": "2026-11-05"
+  },
+  {
+   "name": "Kevin",
+   "text": "Love this hat I used it last weekend playing golf and it was very handy having tees and the ball marker right there.",
+   "product": "Fairway Finder",
+   "date": "2026-10-20"
+  },
+  {
+   "name": "Laura H.",
+   "text": "LOVED that could just slip tees into hat versus in my ponytail or behind ear. Magnetic ball market really stays on well.",
+   "product": "Viper",
+   "date": "2026-10-12"
   },
   {
    "name": "Chris",
@@ -219,22 +171,10 @@
    "date": "2026-06-29"
   },
   {
-   "name": "Elizabeth C.",
-   "text": "Bought a hat for my husband and his buddy. Both say that it is one of their favorite hats. Their only suggestion was to make the ball marker thinner as they said they think it would interfere with a ball.",
-   "product": "BONK Golf",
-   "date": "2026-06-22"
-  },
-  {
    "name": "Tabitha",
    "text": "Functional and i love the color! Comes with tees and a ball marker.",
    "product": "BONK Pinka Fab",
    "date": "2026-06-18"
-  },
-  {
-   "name": "Andrew",
-   "text": "Sooooooo many compliments on the course. I even bought my girlfriend one and she loves it too. I will continue to purchase more colors, i want all colors.",
-   "product": "AmethACE",
-   "date": "2026-06-17"
   },
   {
    "name": "Jim D.",
@@ -247,12 +187,72 @@
    "text": "Love the golf hat as well as the golfball marker. Well made. Tee placement was a great added bonus.",
    "product": "Blue Line Drip",
    "date": "2026-05-20"
+  },
+  {
+   "name": "Leonard",
+   "text": "I can’t wait to use it tomorrow when I play golf. I enjoyed my golf game with new BONK cap perfect fit. Thanks.",
+   "product": "Dunes Day",
+   "date": "2026-05-28"
+  },
+  {
+   "name": "Alex B.",
+   "text": "Everything was as advertised and I couldn’t be happier with my purchase! Price is good and the convenience of the tees and ball marker are great!",
+   "product": "Smoke Show",
+   "date": "2026-05-01"
+  },
+  {
+   "name": "Matt M.",
+   "text": "It is a great golfing hat. Fits well and I like having the tees in my hat. I used to stick the tee over my ear so it is nice to have the tees in the hat sleeves.",
+   "product": "Viper",
+   "date": "2026-04-24"
+  },
+  {
+   "name": "Navysooner",
+   "text": "Great looking hat. Used it for my golf round yesterday for the first time. Excellent feel! Breathable and not too hot. I will buy another hat!",
+   "product": "BONK Golf",
+   "date": "2026-04-20"
+  },
+  {
+   "name": "Lynn B.",
+   "text": "I love this visor! The tee holder and ball marker magnet are awesome!",
+   "product": "BONK Golf",
+   "date": "2026-04-17"
+  },
+  {
+   "name": "Yolanda W.",
+   "text": "This hat is exactly what I needed. Easy access to my tee and my marker!! No more searching my pockets!! Ingenious!!",
+   "product": "BONK Visor - White",
+   "date": "2026-04-21"
+  },
+  {
+   "name": "F.h.",
+   "text": "Great quality hat. Ball marker and tees holder were great while playing a round.",
+   "product": "Blue Clutch",
+   "date": "2026-03-12"
+  },
+  {
+   "name": "Sean",
+   "text": "The Deep Focus has a magnetic bill for my ball marker and side slots for my tees. No more digging through pockets or losing gear in the grass. It’s simple, looks sharp, and actually makes the round easier.",
+   "product": "Deep Focus",
+   "date": "2026-02-18"
+  },
+  {
+   "name": "Bryson C.",
+   "text": "BONK is making high quality of hats with various colors. Love all and highly recommend to any golfers!",
+   "product": "Steel Clutch",
+   "date": "2026-01-30"
+  },
+  {
+   "name": "Patrick L.",
+   "text": "The all day hat is absolutely amazing, the color way is spot on and the magnetic bill with marker and tee holders is just epic! Great hat!",
+   "product": "",
+   "date": "2025-12-07"
   }
  ],
- "updated": "2026-12-31T16:24:51Z",
+ "updated": "2026-12-31T16:26:32Z",
  "stats": {
   "reviews_read": 459,
   "five_star_verified": 401,
-  "email_ready": 48
+  "email_ready": 36
  }
 }
