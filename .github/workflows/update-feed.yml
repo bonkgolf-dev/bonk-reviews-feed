@@ -34,5 +34,6 @@ jobs:
             echo "No change"
           else
             git commit -m "Update reviews feed"
+            git pull --rebase origin main
             git push
           fi
