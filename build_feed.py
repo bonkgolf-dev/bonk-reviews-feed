@@ -168,12 +168,27 @@ def build(raw):
         groups[slot] = [{k: r[k] for k in ("name", "text", "product", "date")}
                         for r in picks[i:i + n]]
         i += n
+    # Website: up to 10 reviews.
+    groups["site"] = [{k: r[k] for k in ("name", "text", "product", "date")} for r in picks[:10]]
+    groups["photos"] = pick_photos(10)
     groups["all"] = [{k: r[k] for k in ("name", "text", "product", "date")} for r in picks[:30]]
     groups["updated"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     groups["stats"] = {"reviews_read": len(raw),
                        "five_star_verified": sum(1 for r in raw if r["stars"] == 5 and r["verified"]),
                        "email_ready": len(picks)}
     return groups
+
+
+def pick_photos(n):
+    """A fresh set of lifestyle photos each day, from the Drive folder mirror."""
+    import os
+    import random
+    if not os.path.exists("photos.json"):
+        return []
+    photos = json.load(open("photos.json"))["photos"]
+    rnd = random.Random(datetime.now(timezone.utc).strftime("%Y-%m-%d"))
+    return [{"url": p["url"], "w": p["w"], "h": p["h"]}
+            for p in rnd.sample(photos, min(n, len(photos)))]
 
 
 def main():
